@@ -1,4 +1,3 @@
-# Časovni načrt
 ## 1. teden
 * Izbira primerne igrice
 * Ustvarjanje novega repozitorija
