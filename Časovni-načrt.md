@@ -9,6 +9,7 @@
 
 ## 3. teden
 * Programiranje igre za dva igralca
+* Načrtovanje igre za računalnik
 
 ## 4. teden
 * Programiranje igre za dva igralca
@@ -24,4 +25,3 @@
 * Priprava na zagovor
 * Programiranje vmesnika za dva igralca preko interneta (opcijsko)
 * Postavitev strežnika za več igralcev in turnirje (opcijsko)
-
