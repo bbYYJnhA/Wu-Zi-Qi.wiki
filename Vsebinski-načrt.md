@@ -1,8 +1,6 @@
-# Pravila igre
-
 # Uporabniški vmesnik
 * tabela 15x15 z gumboma razveljavi in nova igra
-* igralca izmenično s klikom postavita svoje go-figurice na križišča
+* igralca izmenično s klikom postavita svoje go-figurice na križišča mreže
 * gumbi za izbiro težavnosti (opcijsko)
 
 # Igranje računalnika
