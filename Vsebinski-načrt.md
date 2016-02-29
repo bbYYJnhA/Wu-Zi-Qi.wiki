@@ -8,7 +8,8 @@
 * stremenje k zapiranju nasprotnika
 * nagibanje k boljšim možnostim
 
-# Načrtovanje strukture programa
+# Strukture programa
+* **Uporabniški vmesnik:** uporablja knjižnico tkinter
 * datoteka v kateri se zažene igra
 * datoteka računalnik - algoritem, ki se izvaja, če je izbran računalnik
 * datoteka igralec - algoritem, ki se izvaja, če igra človek
